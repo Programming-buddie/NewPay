@@ -2,11 +2,11 @@ const back = document.querySelector(".back");
 const input = document.querySelector("input");
 const keypadButton = document.querySelector(".keyboard");
 const confirmDiv = document.querySelector(".confirmContainer");
-const changeSenderbtn = document.querySelector(".transcation-amount button")
+const changeReceiverbtn = document.querySelector(".transcation-amount button")
 
 
 
-changeSenderbtn.addEventListener("click", ()=>{
+changeReceiverbtn.addEventListener("click", ()=>{
   console.log("No be lie")
 })
 // BACK BUTTON
