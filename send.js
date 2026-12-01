@@ -2,7 +2,13 @@ const back = document.querySelector(".back");
 const input = document.querySelector("input");
 const keypadButton = document.querySelector(".keyboard");
 const confirmDiv = document.querySelector(".confirmContainer");
+const changeSenderbtn = document.querySelector(".transcation-amount button")
 
+
+
+changeSenderbtn.addEventListener("click", ()=>{
+  console.log("No be lie")
+})
 // BACK BUTTON
 back.addEventListener("click", prevPage);
 function prevPage() {
@@ -91,8 +97,8 @@ for (let index = 0; index < numButton.length; index++) {
             alert("You sent "+`₦`+input.value+" to "+document.querySelector(".name").textContent)
             setTimeout(() => {
               confirmDiv.style.display = "none";
-              window.location.href = "index.html"
-            }, 700);
+              // window.location.href = "dashboard.html"
+            }, 200);
             // let balance = Number(localStorage.getItem("balance"))
             // balance -= Number(input.value)
             // console.log(localStorage.setItem("balance", balance))
