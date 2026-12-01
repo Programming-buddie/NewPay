@@ -4,7 +4,8 @@ const keypadButton = document.querySelector(".keyboard");
 const confirmDiv = document.querySelector(".confirmContainer");
 const changeReceiverbtn = document.querySelector(".transcation-amount button")
 
-
+const randomUser = Math.round(Math.random()*6)
+console.log(randomUser)
 
 changeReceiverbtn.addEventListener("click", ()=>{
   console.log("No be lie")
