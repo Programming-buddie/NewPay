@@ -3,12 +3,21 @@ const input = document.querySelector("input");
 const keypadButton = document.querySelector(".keyboard");
 const confirmDiv = document.querySelector(".confirmContainer");
 const changeReceiverbtn = document.querySelector(".transcation-amount button")
+const receiverDetails = document.querySelector(".send-to-details")
 
 const randomUser = Math.round(Math.random()*6)
-console.log(randomUser)
 
+const list_of_contact = {
+  1 : "contact-a",
+  2 : "contact-b",
+  3 : "contact-c",
+  4 : "contact-d",
+  5 : "contact-e",
+  6 : "contact-f"
+}
+console.log(list_of_contact[randomUser])
 changeReceiverbtn.addEventListener("click", ()=>{
-  console.log("No be lie")
+  console.log(randomUser, receiverDetails)
 })
 // BACK BUTTON
 back.addEventListener("click", prevPage);
