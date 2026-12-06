@@ -17,7 +17,9 @@ const list_of_contact = {
 }
 console.log(list_of_contact[randomUser])
 changeReceiverbtn.addEventListener("click", ()=>{
-  console.log(randomUser, receiverDetails)
+  // console.log(randomUser, receiverDetails)
+  // receiverDetails.className=list_of_contact[Math.round(Math.random()*6)]
+  console.log(receiverDetails)
 })
 // BACK BUTTON
 back.addEventListener("click", prevPage);
