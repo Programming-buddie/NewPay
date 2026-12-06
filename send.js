@@ -51,11 +51,19 @@ const list_of_contact = {
     activity: "ethereum",
   },
 };
-console.log(list_of_contact[randomUser]);
+
 changeReceiverbtn.addEventListener("click", () => {
-  console.log(Math.round(Math.random() * 6), receiverDetails);
-  receiverDetails.children[0].className =
-    list_of_contact[Math.round(Math.random() * 6)];
+  // console.log(
+  //   list_of_contact[Math.round(Math.random() * 6)],
+  //   receiverDetails.children[0],
+  //   receiverDetails.children[1],
+  // );
+  console.log(receiverDetails.children[0].children[1])
+  receiverDetails.children[0].children[0].attributes.item[0] = list_of_contact[Math.round(Math.random() * 6)].image
+  receiverDetails.children[1].children[0].textContent = list_of_contact[randomUser].account_name
+  receiverDetails.children[1].children[1].textContent = list_of_contact[randomUser].account_number
+  // receiverDetails.children[0].className =
+  // list_of_contact[Math.round(Math.random() * 6)];
 });
 // BACK BUTTON
 back.addEventListener("click", prevPage);
